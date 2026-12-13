@@ -1,0 +1,6 @@
+{
+  "appId": "cu.dcibel.comparador",
+  "appName": "DCIBEL Comparador",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

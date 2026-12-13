@@ -1,0 +1,9 @@
+{
+  "name": "dcibel-comparador",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DCIBEL - Comparador de importaciones hasta Cuba",
+  "scripts": {"build": "echo 'Web app lista para Capacitor'"},
+  "dependencies": {"@capacitor/android": "^7.4.3", "@capacitor/core": "^7.4.3"},
+  "devDependencies": {"@capacitor/cli": "^7.4.3"}
+}
